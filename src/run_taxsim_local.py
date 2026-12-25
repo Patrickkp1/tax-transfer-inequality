@@ -216,12 +216,10 @@ def main():
                  "poverty_after_taxes_transfers.py"):
         if args.taxes_only and name.startswith("poverty_"):
             continue
-        for folder in (root / "src", root / "src" / "Humanized", root):
-            if (folder / name).is_file():
-                jobs.append(folder / name)
-                break
-        else:
-            raise SystemExit(f"Missing {name}. Check src, src/Humanized or the project root.")
+        job = root / "src" / name
+        if not job.is_file():
+            raise SystemExit(f"Missing src/{name}. Put it alongside run_taxsim_local.py.")
+        jobs.append(job)
     panels = ("transfer_distribution_panel.csv", "cpi_adjusted_dbpi_1979_2022.csv")
     if not args.taxes_only:
         for panel in panels:

@@ -1,10 +1,10 @@
 """Turn the project's Python scripts into Jupyter notebooks.
 
-Each script becomes one notebook, and notebooks/README.md lists them in
+Each script becomes one notebook, and the project README lists them in
 running order.  Nothing is calculated here.  We only copy source code, so
 the notebooks start with no results in them.
 
-Run from anywhere:  python3 tools/py_to_nb.py
+From the project root, run:  python3 tools/py_to_nb.py
 """
 
 import ast
@@ -26,7 +26,7 @@ top_percentile_taxes_transfers_panel sensitivity_table report_figures
 fig_inflation_and_poverty income_visualizations charts_5_6_ultra_top
 per_person_figures top1_share_comparison inequality_decomposition
 appendix_group_tables appendix_table_A5_size_adjusted tax_rate_and_gini_figures
-group_summary_table top1_effective_tax_rate
+group_summary_table top1_effective_tax_rate tax_shares_and_rates
 """.split()
 helpers = ["state_income_tax_taxsim", "taxsim_poverty_taxes", "poverty_after_taxes_transfers"]
 scripts = sorted(p.stem for p in (root / "src").glob("*.py"))
@@ -61,25 +61,24 @@ guide = """# Tax and transfer notebooks
 
 These notebooks contain the same code as the project's Python scripts, split into cells so you can follow one step at a time. Set up the data and Python packages first, as described in the [project README](../README.md). Then install JupyterLab with `python3 -m pip install jupyterlab` and start it from the project root with `python3 -m jupyterlab`. Use a local kernel. Restart it before each notebook and run from the first cell.
 
-Run 01 through 20 once, in order. Notebook 04 also runs the three helper scripts (two tax calculations and the poverty analysis), so do not run those separately. Notebook 21 is optional. Figures and tables go to `output/`.
+Run 01 through 21 in order. Notebook 04 runs the two tax calculations and the poverty analysis, so skip the three reference notebooks labeled 04a, 04b and 04c. Notebook 21 uses the panel from 07 to produce Figures D1–D3 and four CSVs for Appendix D. Figures and tables go to `output/`.
 
-Keep the CPS extracts and any results for individual records private, and clear notebook outputs before sharing.
+Keep the CPS extracts, `output/taxsim_poverty_taxes_1979_1990.csv`, `output/taxsim_warnings.txt` and `output/backups/` on your own computer. Clear notebook outputs before sharing.
 
 To change the code, edit the Python scripts and run `python3 tools/py_to_nb.py`. It replaces the generated notebooks and this page. It never deletes other files, so move obsolete notebooks out of this folder first.
 
 ## Run order
 
 """
-for number, name in enumerate(main + ["tax_shares_and_rates"] + helpers, 1):
-    directory = "Short-Writing-Sample" if name == "tax_shares_and_rates" else "src"
-    path = f"{directory}/{name}.py"
+for number, name in enumerate(main + helpers, 1):
+    path = f"src/{name}.py"
     source = (root / path).read_text(encoding="utf-8")
     label = f"{number:02d}" if name not in helpers else f"04{chr(97 + helpers.index(name))}"
     filename = f"{label}_{name}.ipynb"
     if name == helpers[0]:
         guide += "\n## Reference only: called by notebook 04\n\n"
     guide += f"- [{label} · {name}]({filename}) ([script](../{path}))\n"
-    intro = f"# {label} · {name.replace('_', ' ')}\n\n[Python source](../{path}) · [Run order](README.md)"
+    intro = f"# {label} · {name.replace('_', ' ')}\n\n[Python source](../{path}) · [Run order](../README.md#jupyter-notebooks)"
     if name in helpers:
         intro += "\n\nThis one is for reading only. Run notebook 04 instead, which supplies the tax calculator and input files."
     elif name == "run_taxsim_local":
@@ -119,5 +118,4 @@ subprocess.run([sys.executable, "-u", __file__], cwd=project, check=True)"""))
     notebook = {"nbformat": 4, "nbformat_minor": 4, "metadata": {"kernelspec": kernel}, "cells": cells}
     (folder / filename).write_text(json.dumps(notebook, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
-(folder / "README.md").write_text(guide, encoding="utf-8")
 print(f"Built {number} notebooks in {folder}")

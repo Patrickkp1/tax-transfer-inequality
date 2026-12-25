@@ -2,7 +2,7 @@
 
 How much of what a U.S. household earns is left once taxes are paid and government benefits arrive, and how has that changed since 1979? This project answers for five income groups. It then divides the top fifth into four smaller household groups and makes separate estimates for tax returns with the highest incomes.
 
-The companion paper is `Who Pays More Than They Get Back?`. The scripts write their data, tables and charts to `output/` and never edit the paper.
+The companion paper is Who Pays More Than They Get Back?. The scripts write their data, tables and charts to `output/` and never edit the paper.
 
 ## What the measures mean
 
@@ -12,7 +12,7 @@ The companion paper is `Who Pays More Than They Get Back?`. The scripts write th
 | Net fiscal balance (Figure 2) | Government transfers − taxes | Positive means the group received more from government than it paid. |
 | Net tax rate | 100 × (taxes − government transfers) / earnings | Negative means government benefits exceeded taxes. |
 | Final income as a percentage of earnings | 100 × final income / earnings | At 100%, final income equals earnings. The fiscal balance can still be negative. |
-| Average tax rate (Figure A1) | 100 × taxes / (earnings + government transfers + private receipts) | Transfers enter only the denominator. The separate top 1% tax chart uses earnings alone. |
+| Average tax rate (Figure A2) | 100 × taxes / (earnings + government transfers + private receipts) | Transfers enter only the denominator. The separate top 1% tax chart uses earnings alone. |
 
 Private receipts, such as child support or help from a charity, count as household income but not as government benefits. Suppose a household earns $40,000 and pays $5,000 in taxes. It receives $3,000 in government benefits and $2,000 in private support, so it ends up with $40,000, exactly what it earned. Its fiscal balance is still −$2,000, and its net tax rate is 5%.
 
@@ -24,18 +24,17 @@ Run everything from the project root on macOS or Linux. A local launcher handles
 
 ### Standard layout
 
-Place the 22 analysis scripts and `run_taxsim_local.py` directly in `src/`, along with the medical workbook if you want that optional comparison. The launcher finds the project from its own location, so `data/` and `output/` belong beside `src/`, not inside it.
+Keep all 23 analysis scripts and the launcher, `run_taxsim_local.py`, directly in `src/`. Put the medical workbook there too if you want that comparison. The launcher finds the project from its own location, so `data/` and `output/` belong beside `src/`, not inside it.
 
 ```text
 tax-transfer-inequality/
   requirements.txt
   notebooks/                        Jupyter notebooks and run order
   tools/py_to_nb.py                 rebuilds the notebooks from the scripts
-  src/                              9 pipeline scripts and 13 figure/table scripts
+  src/                              23 analysis scripts plus the launcher
     run_taxsim_local.py             local TAXSIM launcher
+    tax_shares_and_rates.py         Appendix D charts and tax shares
     dbpis-for-17-broad-categories.xlsx   optional medical comparison
-  Short-Writing-Sample/
-    tax_shares_and_rates.py         optional writing sample charts
   data/raw/
     cps_00015.csv
     cps_taxsim_1980_1992.csv
@@ -49,17 +48,17 @@ If you use `Raw-Inputs.zip`, unpack it at the project root and merge its `data/r
 
 ### Jupyter notebooks
 
-If you prefer Jupyter, run the `pip install` line from the block below once, then follow the [notebook run order](notebooks/README.md) instead of the other commands. The notebooks are built from the scripts, so make your edits in the scripts. Then run `python3 tools/py_to_nb.py` from the project root to rebuild the matching notebooks. Anything you changed in those notebooks directly will be overwritten.
+If you prefer Jupyter, run the `pip install` line from the block below once, then follow the numbered notebooks 01 through 21 in order (skip 04a, 04b and 04c) instead of the other commands. The notebooks are built from the scripts, so make your edits in the scripts. Then run `python3 tools/py_to_nb.py` from the project root to rebuild the matching notebooks. Anything you changed in those notebooks directly will be overwritten.
 
-### Run all 22 scripts
+### Run all 23 analysis scripts
 
-There are 20 commands for 22 scripts because the launcher runs three of them. The sequence stops at the first error. Keep the order shown: later scripts read what earlier ones wrote, and Table A5, for instance, needs the CSV from Table A4.
+The 21 commands below run 20 analysis scripts directly and call the launcher once. The launcher runs the other three. Keep the order shown: Table A5, for instance, needs the CSV from Table A4. The sequence stops at the first error.
 
 ```bash
 (
   set -e
   mkdir -p output
-  python3 -m pip install -r requirements.txt mini-racer==0.14.1
+  python3 -m pip install -r requirements.txt
   export DATA_ROOT="$PWD/data/raw"
   export OUTPUT_DIR="$PWD/output"
 
@@ -86,12 +85,13 @@ There are 20 commands for 22 scripts because the launcher runs three of them. Th
   python3 src/tax_rate_and_gini_figures.py
   python3 src/group_summary_table.py
   python3 src/top1_effective_tax_rate.py
+  python3 src/tax_shares_and_rates.py
 )
 ```
 
-### Optional writing sample charts
+### Appendix D: tax shares and average rates
 
-After the main run, use `python3 Short-Writing-Sample/tax_shares_and_rates.py` from the project root. It reads `output/top_percentile_taxes_transfers_panel.csv` and saves its charts and tables in `output/`.
+The last command, `python3 src/tax_shares_and_rates.py`, produces Figures D1–D3. It reads `output/top_percentile_taxes_transfers_panel.csv` and saves the charts and four CSVs in `output/`: `tax_shares_by_quintile.csv`, `tax_shares_inside_top_quintile.csv`, `tax_mix_and_effective_rates.csv` and `tax_share_basis_check.csv`.
 
 ### Local TAXSIM and poverty
 
@@ -103,11 +103,13 @@ The command `python3 src/run_taxsim_local.py` runs the three scripts below in or
 | `taxsim_poverty_taxes.py` | `taxsim_poverty_taxes_1979_1990.csv` | The poverty script |
 | `poverty_after_taxes_transfers.py` | `poverty_rates.csv` | Figure 3 |
 
-Before replacing any CSV, the launcher checks the annual state shares, return IDs, missing taxes and poverty coverage. Previous versions go to `output/backups/`. The CPI and transfer panels are only read, never replaced. To refresh the two tax files and leave the poverty rates unchanged, add `--taxes-only`.
+Before replacing any CSV, the launcher checks the annual state shares, return IDs, missing taxes and poverty coverage. It reads the CPI and transfer panels without changing them. To refresh the two tax files and leave the poverty rates unchanged, add `--taxes-only`.
+
+Keep `output/taxsim_poverty_taxes_1979_1990.csv` private. It contains one record per tax return. Leave it, `output/taxsim_warnings.txt` and the entire `output/backups/` folder out of public archives and off GitHub. The launcher creates these local files as needed. The state shares and poverty rates are aggregates.
 
 The first run uses `curl` to download the [taxsim.app](https://taxsim.app/) [JavaScript loader](https://taxsim.app/taxsim.js) and [WebAssembly calculator](https://taxsim.app/taxsim.wasm) dated `250113`. We check both SHA-256 hashes and cache the files locally. [MiniRacer](https://pypi.org/project/mini-racer/0.14.1/) then runs the calculator inside Python, so no CPS records are uploaded. Results from this [WebAssembly implementation](https://github.com/tmm1/taxsim.js) can differ from those of the older [NBER TAXSIM](https://taxsim.nber.org/taxsim35/) service, which the original scripts contact by default if you run them on their own.
 
-When it finishes, review `output/taxsim_warnings.txt`. Labels `d1` through `d6` count diagnostic messages, not failed returns. In our reference run, both tax scripts reported "More than 25 dependents" for two Arizona returns that had 18 dependents (1983) and 17 (1984). The calculator returned taxes for both. We did not cap dependents or substitute saved amounts.
+When the launcher finishes, review `output/taxsim_warnings.txt`. Labels `d1` through `d6` count diagnostic messages, not failed returns. In our reference run, both tax scripts flagged two returns for their dependent counts. The calculator returned taxes for both. We did not cap dependents or substitute saved amounts.
 
 ### Inflation and poverty
 
@@ -166,7 +168,7 @@ We start with national totals and divide each one among the quintiles. BEA NIPA 
 - state and local funding of public colleges, without research and medical schools (SHEEO)
 - the subsidy value of federal loans: student loans, USDA home loans, SBA disaster home loans, and FHA, VA and USDA mortgage guarantees (OMB Federal Credit Supplement)
 
-To check coverage, [`docs/crs_program_checklist.md`](docs/crs_program_checklist.md) goes through every program on the Congressional Research Service's list of federal low-income programs ([R46986](https://www.congress.gov/crs_external_products/R/PDF/R46986/R46986.3.pdf), FY2008–2020). It shows where each one is counted, or why it is not.
+Appendix B of the paper checks the panel against the Congressional Research Service's list of federal low-income programs ([R46986](https://www.congress.gov/crs_external_products/R/PDF/R46986/R46986.3.pdf), FY2008–2020). Table B1 shows where each program is counted or why it is not.
 
 Most programs are split across quintiles using CBO Tables 5 and 6. The exceptions rely on the Survey of Consumer Finances (loans, FEMA, flood insurance), the Consumer Expenditure Survey (transit) or the CPS October School Enrollment Supplement (public colleges). Household counts come from CBO Table 1.
 
@@ -253,11 +255,13 @@ The second file covers the top groups. It replaces only the ITEP rates, preservi
 | `income_visualizations.py` | real earned income, real income after taxes and transfers, net tax rate (taxes less government transfers divided by earnings), by quintile | Figures 4, 5, 6 |
 | `charts_5_6_ultra_top.py` | real income per household through the top 1%, then per return; Top 400 estimated after 2014 | Figure 7 |
 | `per_person_figures.py` | ratio measured three ways; real income per person | Figures 8, 9 |
+| `sensitivity_table.py` | sensitivity to health coverage values, household size, sampling and tax assumptions | Tables 1, 2 |
 | `top1_share_comparison.py` | top 1% share using eight nonoverlapping household groups, next to CBO, Piketty–Saez–Zucman and Auten–Splinter | Figure 10, Table 3 |
 | `inequality_decomposition.py` | Shapley contributions from earnings, transfers, taxes and household composition | Table 4 |
 | `appendix_group_tables.py` | income, transfers and taxes by group (student loans included once in Other federal), 1979 and 2022 | Tables A1–A4 |
 | `appendix_table_A5_size_adjusted.py` | Table A4 size-adjusted (group mean ÷ √ mean household size); top 1% size is approximate | Table A5 |
 | `tax_rate_and_gini_figures.py` | eight-group Gini; tax rate by household or return | Figures A1, A2 |
+| `src/tax_shares_and_rates.py` | shares of income and taxes, average tax rates and the top fifth’s share over time | Figures D1–D3 |
 | `group_summary_table.py` | 1979 and 2022 group averages and top-to-bottom ratios | Supplement |
 | `top1_effective_tax_rate.py` | Total taxes and federal subtotal as shares of earnings; the subtotal includes state unemployment insurance deposits | Supplement |
 
@@ -368,7 +372,7 @@ Some results are easy to overread. The eight-group Gini omits inequality within 
 
 ## License
 
-The code and the files in `output/` are under the MIT license. Raw data keep each publisher's terms, and the CPS extracts require an IPUMS account.
+The MIT license covers the code and published aggregate outputs. Raw data keep each publisher's terms, and the CPS extracts require an IPUMS account.
 
 ## Citation
 

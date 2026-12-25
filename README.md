@@ -178,7 +178,7 @@ A few programs need extra treatment:
 - State workers' compensation and temporary disability (BEA line 28) are split like social insurance, the same as federal workers' compensation.
 - Refundable credits (EITC, child tax credit) are counted once, as lower income taxes, not as transfers.
 
-The script also writes `credit_subsidy.csv`, `student_loan_subsidy.csv` and `additions.csv`.
+The script also writes `credit_subsidy.csv`, `student_loan_subsidy.csv` and `supplementary_transfer_totals.csv`.
 
 ### 3. `tax_distribution_panel.py`
 

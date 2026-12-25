@@ -747,7 +747,7 @@ output/credit_subsidy.csv
     Official and fair-value estimates ($ millions) for each available
     cohort of the other loan programs, 1992-2022.
 
-output/additions.csv
+output/supplementary_transfer_totals.csv
     Selected transfers outside BEA social benefits ($ millions) and
     selected shares by year.
 """
@@ -1931,5 +1931,5 @@ extras = pd.DataFrame({"year": list(YEARS),
                        "public_college": [round(public_college[y]) for y in YEARS],
                        "public_college_bottom_share": [round(college_share[y][0], 3) for y in YEARS],
                        "public_college_top_share": [round(college_share[y][4], 3) for y in YEARS]})
-extras.to_csv(os.path.join(OUTPUT_DIR, "additions.csv"), index=False)
-print(f"Saved {credit_csv} and additions.csv ($ millions)")
+extras.to_csv(os.path.join(OUTPUT_DIR, "supplementary_transfer_totals.csv"), index=False)
+print(f"Saved {credit_csv} and supplementary_transfer_totals.csv ($ millions)")

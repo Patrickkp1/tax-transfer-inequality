@@ -16,5 +16,5 @@ matplotlib>=3.7      # Figures A1 and A2, and the top 1% tax rate chart
 # cpi_bias_adjusted_dbpi.py uses this to download price data from FRED.
 requests>=2.28
 
-# run_taxsim_local.py uses this to run the tax calculator inside Python.
+# JavaScript runtime for the local TAXSIM calculator.
 mini-racer==0.14.1

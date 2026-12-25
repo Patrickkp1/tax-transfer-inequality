@@ -1,0 +1,18 @@
+# Python packages used by the scripts in src/.
+# Install with:  pip install -r requirements.txt
+# Tested with Python 3.10-3.13.
+
+pandas>=2.0
+numpy>=1.23
+
+# Excel readers (pandas does not install these itself)
+openpyxl>=3.1        # .xlsx files (CBO, OMB, USDA, SBA, ITEP)
+xlrd>=2.0.1          # .xls files (IRS Statistics of Income); pandas 2.x needs 2.0.1 or newer
+
+# Charts
+plotly>=5.18         # most figures
+kaleido              # lets plotly save PNG files (0.2.1 for plotly 5, 1.x for plotly 6)
+matplotlib>=3.7      # Figures A1 and A2
+
+# Downloads from FRED; used only by cpi_bias_adjusted_v5_dbpi.py
+requests>=2.28

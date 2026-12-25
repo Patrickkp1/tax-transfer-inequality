@@ -1,21 +1,20 @@
-# Python packages for the full paper, including the appendix figures and tables.
-# Install with: python3 -m pip install -r requirements.txt
-# Python 3.10-3.13
+# Python packages for the scripts in src/, tested with Python 3.10-3.13.
+# Install them with:  pip install -r requirements.txt
 
 pandas>=2.0
 numpy>=1.23
 
-# Excel readers
+# pandas needs these two to open Excel files but does not install them itself.
 openpyxl>=3.1        # .xlsx files (CBO, OMB, USDA, SBA, ITEP)
-xlrd>=2.0.1          # .xls files (IRS Statistics of Income)
+xlrd>=2.0.1          # .xls files (IRS Statistics of Income), minimum version for pandas 2.x
 
 # Charts
-plotly>=5.18
-kaleido              # Export Plotly figures as PNG files
-matplotlib>=3.7      # Includes the federal, state and local tax figures
+plotly>=5.18         # most figures
+kaleido              # saves plotly figures as PNG (0.2.1 for plotly 5, 1.x for plotly 6)
+matplotlib>=3.7      # Figures A1 and A2, and the top 1% tax rate chart
 
-# FRED downloads for the CPI series
+# cpi_bias_adjusted_dbpi.py uses this to download price data from FRED.
 requests>=2.28
 
-# JavaScript runtime
+# run_taxsim_local.py uses this to run the tax calculator inside Python.
 mini-racer==0.14.1

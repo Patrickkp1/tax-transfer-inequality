@@ -1,0 +1,9 @@
+check,ratio_1979,ratio_2022,change_1979_to_2022
+Baseline (per household),3.19,4.07,0.88
+Group mean income / √ mean household size,2.91,3.59,0.68
+Per person,2.66,3.17,0.51
+Medicaid counted at 50% of cost,3.32,4.52,1.19
+Medicaid counted at 20% of cost,3.41,4.84,1.42
+Exclude Medicaid/CHIP and Medicare,3.8,6.37,2.57
+"CPS sampling error, low end of 95% range",3.14,3.97,0.77
+"CPS sampling error, high end of 95% range",3.23,4.15,0.97

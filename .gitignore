@@ -1,10 +1,17 @@
-data/raw/cps_00015.csv
-**/.DS_Store
-.DS_Store
-~$*
+# IPUMS CPS extracts, which cannot be reposted
 data/raw/cps_00015.csv
 data/raw/cps_taxsim_1980_1992.csv
+data/raw/cps_poverty_1980_2023.csv.gz
+data/raw/cps_oct/
+
+# Tax results for individual CPS records, and the launcher's backup copies
+output/taxsim_poverty_taxes_1979_1990.csv
+output/backups/
+
+# macOS and Excel temporary files
 .DS_Store
 ~$*
-data/raw/cps_00015.csv
-data/raw/cps_taxsim_1980_1992.csv
+
+# Any other CPS extract, wherever it is saved
+cps_*.csv
+cps_*.csv.gz

@@ -23,19 +23,21 @@ SOFTWARE.
 ---------------------------------------------------------------------------
 Note on third-party data:
 
-This repository's source code is licensed under the terms above.  However,
-the underlying datasets in data/raw/ are redistributed from their original
-publishers — the U.S. Census Bureau (via IPUMS), Congressional Budget Office,
-Internal Revenue Service Statistics of Income Division, Office of Management
-and Budget, Bureau of Economic Analysis, Bureau of Labor Statistics, Social
-Security Administration, USDA Food and Nutrition Service, U.S. Department of
-Health and Human Services / CMS, USAC, the Tax Policy Center / Census State
-& Local Government Finance, and Giving USA.  Each retains its own license,
-attribution, and redistribution policy.  IPUMS in particular requires user
-registration and an end-user agreement; the cps_00015.csv extract included
-in this repository was obtained under a personal IPUMS account and is
-redistributed solely for replication of the analyses in this repository
-(see https://cps.ipums.org/cps/citation.shtml for required citation).
+The MIT License above covers the source code, the scripts and the derived
+panel CSVs in output/.  It does not cover the data files in data/raw/, which
+come from other publishers.  Each publisher keeps its own license, attribution
+rules and redistribution policy, so check those before reusing the data.
 
-The MIT License above applies only to the source code, scripts, and derived
-panel CSVs in output/ — not to the upstream data files in data/raw/.
+The publishers include the Congressional Budget Office, the Internal Revenue
+Service Statistics of Income Division, the Office of Management and Budget,
+the Bureau of Economic Analysis, the Bureau of Labor Statistics, the Social
+Security Administration, the USDA Food and Nutrition Service, the U.S.
+Department of Health and Human Services / CMS, USAC and Giving USA.  State and
+local finance figures are from the Tax Policy Center / Census State & Local
+Government Finance.
+
+The analysis also uses U.S. Census Bureau survey data obtained through IPUMS.
+IPUMS requires each user to register and accept an end-user agreement.  For
+that reason the extracts, including cps_00015.csv, are not in this repository.
+To replicate the results, download them with your own IPUMS account.  The
+required citation is at https://cps.ipums.org/cps/citation.shtml.

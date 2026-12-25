@@ -1,0 +1,86 @@
+{
+  "source": "Gramm, Ekelund & Early (2022) 'The Myth of American Inequality', Tables 2.1-2.4",
+  "year": 2017,
+  "notes": "All values are average per household in current (2017) dollars. Quintiles are based on earned income.",
+  
+  "table_2_1_earned_income": {
+    "description": "Average earned household income and components by quintile, 2017",
+    "quintiles": ["Bottom", "Second", "Middle", "Fourth", "Top"],
+    "max_earned_income_in_quintile": [18026, 46655, 87171, 147336, null],
+    "total_earned_income": [4908, 30931, 66148, 112563, 295904],
+    "wages_salaries_self_employed": [2211, 19605, 46171, 81766, 212494],
+    "employer_paid_benefits": [2218, 9941, 17672, 25829, 33781],
+    "earned_income_saving_investing": [480, 1384, 2306, 4968, 49629],
+    "average_all": 102093
+  },
+
+  "table_2_2_transfers": {
+    "description": "Government transfer payments per household, 2017",
+    "quintiles": ["Bottom", "Second", "Middle", "Fourth", "Top"],
+    "total_government_transfers": [45389, 29793, 17850, 9738, 7282],
+    "total_federal_transfers": [41783, 27757, 16760, 9369, 7073],
+    "social_security_oasi": [10958, 6885, 4723, 3315, 2875],
+    "medicare": [7986, 4720, 3724, 2604, 2360],
+    "social_security_disability": [2575, 1349, 827, 608, 569],
+    "medicaid_chip": [9634, 7056, 3893, 1706, 796],
+    "snap": [1504, 726, 187, 91, 0],
+    "other_federal_transfers": [9126, 7021, 3406, 1044, 473],
+    "total_state_local_transfers": [3606, 2037, 1090, 370, 209],
+    "average_all": 22010
+  },
+
+  "table_2_3_taxes": {
+    "description": "Federal, state, and local taxes per household, 2017",
+    "quintiles": ["Bottom", "Second", "Middle", "Fourth", "Top"],
+    "total_federal_taxes": [969, 3809, 10499, 22382, 80828],
+    "personal_income_taxes_federal": [0, 0, 2486, 8527, 54006],
+    "payroll_taxes": [332, 2947, 6939, 12289, 22100],
+    "other_federal": [637, 862, 1073, 1565, 4722],
+    "total_state_local_taxes": [3027, 5032, 8815, 12652, 26169],
+    "sales_taxes": [1171, 2468, 4691, 5721, 8453],
+    "personal_income_taxes_state_local": [8, 354, 1261, 2702, 11266],
+    "property_taxes_other": [1847, 2210, 2864, 4229, 6450],
+    "total_taxes": [3996, 8841, 19314, 35034, 106997],
+    "average_all_taxes": 34837
+  },
+
+  "table_2_4_summary": {
+    "description": "Average annual household income, transfers, taxes and resulting after-tax income, 2017",
+    "quintiles": ["Bottom", "Second", "Middle", "Fourth", "Top"],
+    "earned_income": [4908, 30931, 66148, 112563, 295904],
+    "government_transfers": [45389, 29793, 17850, 9738, 7282],
+    "private_transfers": [3313, 2041, 947, 865, 845],
+    "income_before_taxes": [53610, 62765, 84945, 123166, 304030],
+    "total_taxes": [3996, 8841, 19314, 35034, 106997],
+    "income_after_taxes": [49613, 53924, 65631, 88132, 197034],
+    "tax_rate_pct": [7.5, 14.1, 22.7, 28.4, 35.2],
+    "income_after_taxes_pct_of_earned": [1010.9, 174.3, 99.2, 78.3, 66.6],
+    "average_all": {
+      "earned_income": 102093,
+      "government_transfers": 22010,
+      "private_transfers": 1602,
+      "income_before_taxes": 125705,
+      "total_taxes": 34837,
+      "income_after_taxes": 90868,
+      "tax_rate_pct": 27.7
+    }
+  },
+
+  "household_size_by_quintile": {
+    "quintiles": ["Bottom", "Second", "Middle", "Fourth", "Top"],
+    "avg_persons": [1.69, 2.23, 2.51, 2.81, 3.10]
+  },
+
+  "key_aggregates_2017": {
+    "total_earned_income_trillions": 13.0,
+    "total_government_transfers_trillions": 2.8,
+    "total_private_transfers_trillions": 0.2,
+    "total_taxes_trillions": 4.4,
+    "total_income_after_taxes_trillions": 11.7,
+    "transfer_pct_personal_income": 18.2,
+    "federal_share_of_transfers": 0.93,
+    "state_local_share_of_transfers": 0.07,
+    "census_counted_pct_transfers": 0.33,
+    "note": "Census counted only 8 of 100+ federal transfer programs"
+  }
+}

@@ -265,7 +265,7 @@ the true rate of inflation, and that overstatement compounds over a 43-year
 horizon into a meaningful distortion of the headline inequality story. The
 panels in this paper are deflated using the Early and Furth (2021) ``True CPI''
 alternative index. The reasoning is summarized below; the full derivation lives
-in \texttt{src/cpi\_bias\_adjusted\_v3\_dbpi.py} and Figure~\ref{fig:cpi}.
+in \texttt{src/cpi\_bias\_adjusted\_dbpi.py} and Figure~\ref{fig:cpi}.
 
 The academic literature has documented three distinct upward biases in the
 official CPI-U:
@@ -306,7 +306,7 @@ against 75\% for official CPI Medical Care over the same window.
 
 \begin{figure}[!htb]
 \centering
-\includegraphics[width=0.95\linewidth]{../output/cpi_headline_v3.png}
+\includegraphics[width=0.95\linewidth]{../output/cpi_headline.png}
 \caption{U.S. inflation 1979--2022, three measures. CPI-U is the official
 BLS series; Chained CPI splices BEA's PCEPI (1979--1999) to BLS's C-CPI-U
 (2000+) and removes substitution bias only; True CPI further deflates the
@@ -335,7 +335,7 @@ is the index used by Gramm, Ekelund, and Early in \emph{The Myth of
 American Inequality}, the closest published precedent for this style of
 analysis. Sensitivity to deflator choice can be reproduced by re-running
 the charts against the \texttt{CPI\_U\_idx} column of
-\texttt{cpi\_adjusted\_v3\_dbpi\_1979\_2022.csv}, which is included in the
+\texttt{cpi\_adjusted\_dbpi\_1979\_2022.csv}, which is included in the
 same output file.
 
 \subsection{Real income growth, 1979--2022}

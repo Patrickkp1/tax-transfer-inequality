@@ -1,0 +1,17 @@
+year,group,unit,top400_estimated,earned_income,govt_transfers,priv_transfers,total_taxes,income_after_transfers_taxes,iat_pct_earned
+1979,Bottom quintile,household,False,2240,7534,891,1182,9483,423.3
+1979,Second quintile,household,False,11750,3113,331,3607,11587,98.6
+1979,Middle quintile,household,False,19773,1868,224,6349,15516,78.5
+1979,Fourth quintile,household,False,27392,1386,156,9355,19579,71.5
+1979,Top quintile,household,False,50112,1438,153,21479,30224,60.3
+1979,Top 1 percent,household,False,219265,3025,153,105548,116895,53.3
+2022,Bottom quintile,household,False,8163,49708,4519,4599,57791,708.0
+2022,Second quintile,household,False,49857,34828,895,13532,72048,144.5
+2022,Middle quintile,household,False,90544,25631,514,25716,90973,100.5
+2022,Fourth quintile,household,False,144418,18934,322,45490,118184,81.8
+2022,Top quintile,household,False,386121,16825,403,168229,235120,60.9
+2022,Top 1 percent,household,False,2966416,25741,403,1342923,1649637,55.6
+2022,Top 0.1 percent,tax return,False,12860930,25741,403,5819120,7067954,55.0
+2022,Top 0.01 percent,tax return,False,62011377,25741,403,27597933,34439588,55.5
+2022,Top 0.001 percent,tax return,False,272111326,25741,403,119479660,152657810,56.1
+2022,Top 400 tax returns,tax return,True,649139545,25741,403,280656725,368508964,56.8

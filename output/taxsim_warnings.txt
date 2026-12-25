@@ -1,0 +1,127 @@
+state_income_tax_taxsim.py 1979 1 {'d2': 72240, 'd3': 72240, 'd1': 72240, 'd4': 36120, 'd5': 36120, 'd6': 36120}
+state_income_tax_taxsim.py 1979 10001 {'d2': 55632, 'd3': 55632, 'd1': 55632, 'd4': 27816, 'd5': 27816, 'd6': 27816}
+state_income_tax_taxsim.py 1979 60001 {'d1': 12720}
+state_income_tax_taxsim.py 1979 80001 {'d2': 9552, 'd3': 9552, 'd1': 9552, 'd4': 4776, 'd5': 4776, 'd6': 4776}
+state_income_tax_taxsim.py 1979 90001 {'d1': 1944}
+state_income_tax_taxsim.py 1980 1 {'d2': 74736, 'd3': 74736, 'd1': 74736, 'd4': 37368, 'd5': 37368, 'd6': 37368}
+state_income_tax_taxsim.py 1980 10001 {'d2': 49944, 'd3': 49944, 'd1': 49944, 'd4': 24972, 'd5': 24972, 'd6': 24972}
+state_income_tax_taxsim.py 1980 60001 {'d1': 12288}
+state_income_tax_taxsim.py 1980 80001 {'d2': 9096, 'd3': 9096, 'd1': 9096, 'd4': 4548, 'd5': 4548, 'd6': 4548}
+state_income_tax_taxsim.py 1980 90001 {'d1': 1212}
+state_income_tax_taxsim.py 1981 1 {'d2': 100104, 'd3': 100104, 'd1': 100104, 'd4': 50052, 'd5': 50052, 'd6': 50052}
+state_income_tax_taxsim.py 1981 10001 {'d2': 21360, 'd3': 21360, 'd1': 21360, 'd4': 10680, 'd5': 10680, 'd6': 10680}
+state_income_tax_taxsim.py 1981 50001 {'d1': 9504}
+state_income_tax_taxsim.py 1981 70001 {'d2': 8016, 'd3': 8016, 'd1': 8016, 'd4': 4008, 'd5': 4008, 'd6': 4008}
+state_income_tax_taxsim.py 1981 80001 {'d1': 900}
+state_income_tax_taxsim.py 1982 1 {'d2': 101382, 'd3': 101382, 'd1': 101382, 'd4': 50691, 'd5': 50691, 'd6': 50691}
+state_income_tax_taxsim.py 1982 10001 {'d2': 27144, 'd3': 27144, 'd1': 27144, 'd4': 13572, 'd5': 13572, 'd6': 13572}
+state_income_tax_taxsim.py 1982 50001 {'d1': 6522}
+state_income_tax_taxsim.py 1982 60001 {'d1': 3768}
+state_income_tax_taxsim.py 1982 70001 {'d2': 7512, 'd3': 7512, 'd1': 7512, 'd4': 3756, 'd5': 3756, 'd6': 3756}
+state_income_tax_taxsim.py 1982 80001 {'d1': 852}
+state_income_tax_taxsim.py 1983 1 {'d2': 100992, 'd3': 100992, 'd1': 100992, 'd4': 50496, 'd5': 50496, 'd6': 50496}
+state_income_tax_taxsim.py 1983 10001 {'d2': 27636, 'd3': 27636, 'd1': 27636, 'd4': 13818, 'd5': 13818, 'd6': 13818}
+state_income_tax_taxsim.py 1983 50001 {'d1': 10518}
+state_income_tax_taxsim.py 1983 60001 {'d1': 1074, 'TAXSIM: More than 25 dependents:   18.000000000000000': 1}
+state_income_tax_taxsim.py 1983 70001 {'d2': 6744, 'd3': 6744, 'd1': 6744, 'd4': 3372, 'd5': 3372, 'd6': 3372}
+state_income_tax_taxsim.py 1983 80001 {'d1': 1212}
+state_income_tax_taxsim.py 1984 1 {'d2': 89556, 'd3': 89556, 'd1': 89556, 'd4': 44778, 'd5': 44778, 'd6': 44778}
+state_income_tax_taxsim.py 1984 10001 {'d2': 53244, 'd3': 53244, 'd1': 53244, 'd4': 26622, 'd5': 26622, 'd6': 26622}
+state_income_tax_taxsim.py 1984 60001 {'d1': 11364, 'TAXSIM: More than 25 dependents:   17.000000000000000': 1}
+state_income_tax_taxsim.py 1984 70001 {'d2': 6936, 'd3': 6936, 'd1': 6936, 'd4': 3468, 'd5': 3468, 'd6': 3468}
+state_income_tax_taxsim.py 1984 80001 {'d1': 1116}
+state_income_tax_taxsim.py 1985 1 {'d2': 82848, 'd3': 82848, 'd1': 82848, 'd4': 41424, 'd5': 41424, 'd6': 41424}
+state_income_tax_taxsim.py 1985 10001 {'d2': 64848, 'd3': 64848, 'd1': 64848, 'd4': 32424, 'd5': 32424, 'd6': 32424}
+state_income_tax_taxsim.py 1985 60001 {'d1': 10878}
+state_income_tax_taxsim.py 1985 70001 {'d2': 6864, 'd3': 6864, 'd1': 6864, 'd4': 3432, 'd5': 3432, 'd6': 3432}
+state_income_tax_taxsim.py 1985 80001 {'d1': 1104}
+state_income_tax_taxsim.py 1986 1 {'d2': 85644, 'd3': 85644, 'd1': 85644, 'd4': 42822, 'd5': 42822, 'd6': 42822}
+state_income_tax_taxsim.py 1986 10001 {'d2': 58644, 'd3': 58644, 'd1': 58644, 'd4': 29322, 'd5': 29322, 'd6': 29322}
+state_income_tax_taxsim.py 1986 60001 {'d1': 10428}
+state_income_tax_taxsim.py 1986 70001 {'d2': 7176, 'd3': 7176, 'd1': 7176, 'd4': 3588, 'd5': 3588, 'd6': 3588}
+state_income_tax_taxsim.py 1986 80001 {'d1': 1032}
+state_income_tax_taxsim.py 1987 1 {'d2': 81708, 'd3': 81708, 'd1': 81708, 'd4': 40854, 'd5': 40854, 'd6': 40854}
+state_income_tax_taxsim.py 1987 10001 {'d2': 60036, 'd3': 60036, 'd1': 60036, 'd4': 30018, 'd5': 30018, 'd6': 30018}
+state_income_tax_taxsim.py 1987 60001 {'d1': 10512}
+state_income_tax_taxsim.py 1987 70001 {'d2': 7980, 'd3': 7980, 'd1': 7980, 'd4': 3990, 'd5': 3990, 'd6': 3990}
+state_income_tax_taxsim.py 1987 80001 {'d1': 972}
+state_income_tax_taxsim.py 1988 1 {'d2': 84900, 'd3': 84900, 'd1': 84900, 'd4': 42450, 'd5': 42450, 'd6': 42450}
+state_income_tax_taxsim.py 1988 10001 {'d2': 7296, 'd3': 7296, 'd1': 7296, 'd4': 3648, 'd5': 3648, 'd6': 3648}
+state_income_tax_taxsim.py 1988 50001 {'d1': 10812}
+state_income_tax_taxsim.py 1988 70001 {'d2': 4308, 'd3': 4308, 'd1': 5412, 'd4': 2154, 'd5': 2154, 'd6': 2154}
+state_income_tax_taxsim.py 1989 1 {'d2': 83064, 'd3': 83064, 'd1': 83064, 'd4': 41532, 'd5': 41532, 'd6': 41532}
+state_income_tax_taxsim.py 1989 10001 {'d2': 68460, 'd3': 68460, 'd1': 68460, 'd4': 34230, 'd5': 34230, 'd6': 34230}
+state_income_tax_taxsim.py 1989 60001 {'d1': 11292}
+state_income_tax_taxsim.py 1989 70001 {'d2': 7356, 'd3': 7356, 'd1': 7356, 'd4': 3678, 'd5': 3678, 'd6': 3678}
+state_income_tax_taxsim.py 1989 80001 {'d1': 1128}
+state_income_tax_taxsim.py 1990 1 {'d2': 87396, 'd3': 87396, 'd1': 87396, 'd4': 43698, 'd5': 43698, 'd6': 43698}
+state_income_tax_taxsim.py 1990 10001 {'d2': 63276, 'd3': 63276, 'd1': 63276, 'd4': 31638, 'd5': 31638, 'd6': 31638}
+state_income_tax_taxsim.py 1990 60001 {'d1': 11406}
+state_income_tax_taxsim.py 1990 70001 {'d2': 6792, 'd3': 6792, 'd1': 6792, 'd4': 3396, 'd5': 3396, 'd6': 3396}
+state_income_tax_taxsim.py 1990 80001 {'d1': 1104}
+state_income_tax_taxsim.py 1991 1 {'d2': 87660, 'd3': 87660, 'd1': 87660, 'd4': 43830, 'd5': 43830, 'd6': 43830}
+state_income_tax_taxsim.py 1991 10001 {'d2': 58008, 'd3': 58008, 'd1': 58008, 'd4': 29004, 'd5': 29004, 'd6': 29004}
+state_income_tax_taxsim.py 1991 60001 {'d1': 10452}
+state_income_tax_taxsim.py 1991 70001 {'d2': 5856, 'd3': 5856, 'd1': 5856, 'd4': 2928, 'd5': 2928, 'd6': 2928}
+state_income_tax_taxsim.py 1991 80001 {'d1': 792}
+taxsim_poverty_taxes.py 1979 1 {'d2': 72240, 'd3': 72240, 'd1': 72240, 'd4': 36120, 'd5': 36120, 'd6': 36120}
+taxsim_poverty_taxes.py 1979 10001 {'d2': 55632, 'd3': 55632, 'd1': 55632, 'd4': 27816, 'd5': 27816, 'd6': 27816}
+taxsim_poverty_taxes.py 1979 60001 {'d1': 12720}
+taxsim_poverty_taxes.py 1979 80001 {'d2': 9552, 'd3': 9552, 'd1': 9552, 'd4': 4776, 'd5': 4776, 'd6': 4776}
+taxsim_poverty_taxes.py 1979 90001 {'d1': 1944}
+taxsim_poverty_taxes.py 1980 1 {'d2': 74736, 'd3': 74736, 'd1': 74736, 'd4': 37368, 'd5': 37368, 'd6': 37368}
+taxsim_poverty_taxes.py 1980 10001 {'d2': 49944, 'd3': 49944, 'd1': 49944, 'd4': 24972, 'd5': 24972, 'd6': 24972}
+taxsim_poverty_taxes.py 1980 60001 {'d1': 12288}
+taxsim_poverty_taxes.py 1980 80001 {'d2': 9096, 'd3': 9096, 'd1': 9096, 'd4': 4548, 'd5': 4548, 'd6': 4548}
+taxsim_poverty_taxes.py 1980 90001 {'d1': 1212}
+taxsim_poverty_taxes.py 1981 1 {'d2': 100104, 'd3': 100104, 'd1': 100104, 'd4': 50052, 'd5': 50052, 'd6': 50052}
+taxsim_poverty_taxes.py 1981 10001 {'d2': 21360, 'd3': 21360, 'd1': 21360, 'd4': 10680, 'd5': 10680, 'd6': 10680}
+taxsim_poverty_taxes.py 1981 50001 {'d1': 9504}
+taxsim_poverty_taxes.py 1981 70001 {'d2': 8016, 'd3': 8016, 'd1': 8016, 'd4': 4008, 'd5': 4008, 'd6': 4008}
+taxsim_poverty_taxes.py 1981 80001 {'d1': 900}
+taxsim_poverty_taxes.py 1982 1 {'d2': 101382, 'd3': 101382, 'd1': 101382, 'd4': 50691, 'd5': 50691, 'd6': 50691}
+taxsim_poverty_taxes.py 1982 10001 {'d2': 27144, 'd3': 27144, 'd1': 27144, 'd4': 13572, 'd5': 13572, 'd6': 13572}
+taxsim_poverty_taxes.py 1982 50001 {'d1': 6522}
+taxsim_poverty_taxes.py 1982 60001 {'d1': 3768}
+taxsim_poverty_taxes.py 1982 70001 {'d2': 7512, 'd3': 7512, 'd1': 7512, 'd4': 3756, 'd5': 3756, 'd6': 3756}
+taxsim_poverty_taxes.py 1982 80001 {'d1': 852}
+taxsim_poverty_taxes.py 1983 1 {'d2': 100992, 'd3': 100992, 'd1': 100992, 'd4': 50496, 'd5': 50496, 'd6': 50496}
+taxsim_poverty_taxes.py 1983 10001 {'d2': 27636, 'd3': 27636, 'd1': 27636, 'd4': 13818, 'd5': 13818, 'd6': 13818}
+taxsim_poverty_taxes.py 1983 50001 {'d1': 10518}
+taxsim_poverty_taxes.py 1983 60001 {'d1': 1074, 'TAXSIM: More than 25 dependents:   18.000000000000000': 1}
+taxsim_poverty_taxes.py 1983 70001 {'d2': 6744, 'd3': 6744, 'd1': 6744, 'd4': 3372, 'd5': 3372, 'd6': 3372}
+taxsim_poverty_taxes.py 1983 80001 {'d1': 1212}
+taxsim_poverty_taxes.py 1984 1 {'d2': 89556, 'd3': 89556, 'd1': 89556, 'd4': 44778, 'd5': 44778, 'd6': 44778}
+taxsim_poverty_taxes.py 1984 10001 {'d2': 53244, 'd3': 53244, 'd1': 53244, 'd4': 26622, 'd5': 26622, 'd6': 26622}
+taxsim_poverty_taxes.py 1984 60001 {'d1': 11364, 'TAXSIM: More than 25 dependents:   17.000000000000000': 1}
+taxsim_poverty_taxes.py 1984 70001 {'d2': 6936, 'd3': 6936, 'd1': 6936, 'd4': 3468, 'd5': 3468, 'd6': 3468}
+taxsim_poverty_taxes.py 1984 80001 {'d1': 1116}
+taxsim_poverty_taxes.py 1985 1 {'d2': 82848, 'd3': 82848, 'd1': 82848, 'd4': 41424, 'd5': 41424, 'd6': 41424}
+taxsim_poverty_taxes.py 1985 10001 {'d2': 64848, 'd3': 64848, 'd1': 64848, 'd4': 32424, 'd5': 32424, 'd6': 32424}
+taxsim_poverty_taxes.py 1985 60001 {'d1': 10878}
+taxsim_poverty_taxes.py 1985 70001 {'d2': 6864, 'd3': 6864, 'd1': 6864, 'd4': 3432, 'd5': 3432, 'd6': 3432}
+taxsim_poverty_taxes.py 1985 80001 {'d1': 1104}
+taxsim_poverty_taxes.py 1986 1 {'d2': 85644, 'd3': 85644, 'd1': 85644, 'd4': 42822, 'd5': 42822, 'd6': 42822}
+taxsim_poverty_taxes.py 1986 10001 {'d2': 58644, 'd3': 58644, 'd1': 58644, 'd4': 29322, 'd5': 29322, 'd6': 29322}
+taxsim_poverty_taxes.py 1986 60001 {'d1': 10428}
+taxsim_poverty_taxes.py 1986 70001 {'d2': 7176, 'd3': 7176, 'd1': 7176, 'd4': 3588, 'd5': 3588, 'd6': 3588}
+taxsim_poverty_taxes.py 1986 80001 {'d1': 1032}
+taxsim_poverty_taxes.py 1987 1 {'d2': 81708, 'd3': 81708, 'd1': 81708, 'd4': 40854, 'd5': 40854, 'd6': 40854}
+taxsim_poverty_taxes.py 1987 10001 {'d2': 60036, 'd3': 60036, 'd1': 60036, 'd4': 30018, 'd5': 30018, 'd6': 30018}
+taxsim_poverty_taxes.py 1987 60001 {'d1': 10512}
+taxsim_poverty_taxes.py 1987 70001 {'d2': 7980, 'd3': 7980, 'd1': 7980, 'd4': 3990, 'd5': 3990, 'd6': 3990}
+taxsim_poverty_taxes.py 1987 80001 {'d1': 972}
+taxsim_poverty_taxes.py 1988 1 {'d2': 84900, 'd3': 84900, 'd1': 84900, 'd4': 42450, 'd5': 42450, 'd6': 42450}
+taxsim_poverty_taxes.py 1988 10001 {'d2': 7296, 'd3': 7296, 'd1': 7296, 'd4': 3648, 'd5': 3648, 'd6': 3648}
+taxsim_poverty_taxes.py 1988 50001 {'d1': 10812}
+taxsim_poverty_taxes.py 1988 70001 {'d2': 4308, 'd3': 4308, 'd1': 5412, 'd4': 2154, 'd5': 2154, 'd6': 2154}
+taxsim_poverty_taxes.py 1989 1 {'d2': 83088, 'd3': 83088, 'd1': 83088, 'd4': 41544, 'd5': 41544, 'd6': 41544}
+taxsim_poverty_taxes.py 1989 10001 {'d2': 68460, 'd3': 68460, 'd1': 68460, 'd4': 34230, 'd5': 34230, 'd6': 34230}
+taxsim_poverty_taxes.py 1989 60001 {'d1': 11292}
+taxsim_poverty_taxes.py 1989 70001 {'d2': 7356, 'd3': 7356, 'd1': 7356, 'd4': 3678, 'd5': 3678, 'd6': 3678}
+taxsim_poverty_taxes.py 1989 80001 {'d1': 1128}
+taxsim_poverty_taxes.py 1990 1 {'d2': 87408, 'd3': 87408, 'd1': 87408, 'd4': 43704, 'd5': 43704, 'd6': 43704}
+taxsim_poverty_taxes.py 1990 10001 {'d2': 63276, 'd3': 63276, 'd1': 63276, 'd4': 31638, 'd5': 31638, 'd6': 31638}
+taxsim_poverty_taxes.py 1990 60001 {'d1': 11406}
+taxsim_poverty_taxes.py 1990 70001 {'d2': 6792, 'd3': 6792, 'd1': 6792, 'd4': 3396, 'd5': 3396, 'd6': 3396}
+taxsim_poverty_taxes.py 1990 80001 {'d1': 1104}
